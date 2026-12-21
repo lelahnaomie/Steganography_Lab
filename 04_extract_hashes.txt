@@ -1,0 +1,2 @@
+b2b3197117fc36da4580d7f235a5a3b10907c1db4d8fd7ca5072d516703e8ebe  secret.txt
+b2b3197117fc36da4580d7f235a5a3b10907c1db4d8fd7ca5072d516703e8ebe  ../extracted/extracted_secret.txt
